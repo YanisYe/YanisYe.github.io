@@ -10,7 +10,9 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About Me
 
-I am currently an M.S. student in **Computer Technology** at [Shenzhen University](https://www.szu.edu.cn/). Before that, I received my B.S. in **Information and Computational Science** from **Guangdong University of Technology**. My research develops intelligent systems for complex physical and spatial environments through an AI-driven interdisciplinary approach.
+Since **July 2026**, I have been a **Research Assistant** at [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/) (**HKUST(GZ)**), supervised by **Prof. Kaishun Wu**.
+
+Previously, I studied **Computer Technology** (M.S.) at [Shenzhen University](https://www.szu.edu.cn/) and received my B.S. in **Information and Computational Science** from **Guangdong University of Technology**. My research develops intelligent systems for complex physical and spatial environments through an AI-driven interdisciplinary approach.
 
 My current work centers on **AI for Agri-Climate Systems**, bridging physics-based modeling, data-driven learning, and agent-based reasoning to support reliable decisions in dynamic environmental systems. I am especially interested in physics-informed operator learning, knowledge-enhanced deep reinforcement learning, constrained spatial decision-making, and generalizable knowledge-aware agents for safety-critical scientific applications.
 
@@ -26,6 +28,7 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
 <span class='anchor' id='news'></span>
 # 🔥 News
 
+- *2026.7*: I joined HKUST(GZ) as a Research Assistant, supervised by Prof. Kaishun Wu.
 - *2026.4.28*: MSPNO was accepted by IJCAI 2026. It learns high-resolution meteorological fields with spherical, multi-scale, and physics-informed neural operators.
 
 <span class='anchor' id='education'></span>
@@ -44,7 +47,7 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
 <div class="paper-box">
   <div class="paper-box-image"><img src="{{ '/images/research/mspno-method.jpg' | relative_url }}" alt="MSPNO method thumbnail"></div>
   <div class="paper-box-text">
-    <strong>MSPNO: Spherical Physics-informed Neural Operator for Meteorological Downscaling</strong><br>
+    <strong><a href="https://www.ijcai.org/proceedings/2026/0734.pdf">MSPNO: Spherical Physics-informed Neural Operator for Meteorological Downscaling</a></strong><br>
     A spherical, multi-scale, and physics-informed operator learning framework for high-resolution climate field modeling. The project combines spherical Laplacian decomposition, localized spherical integral operators, and physics-informed constraints to improve geometric continuity and physical consistency.
   </div>
 </div>
@@ -70,7 +73,7 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
 
 \* denotes equal contribution or co-first authorship where indicated by the source CV. Status labels are reported conservatively.
 
-- <span style="font-size: 0.92em;">**Spherical Physics-informed Neural Operator with Multi-scale Coupling for Meteorological Downscaling**</span>  
+- <span style="font-size: 0.92em;">**[Spherical Physics-informed Neural Operator with Multi-scale Coupling for Meteorological Downscaling](https://www.ijcai.org/proceedings/2026/0734.pdf)**</span><br>
   <span style="font-size: 0.869em;"><strong>Yiqiang Ye<sup>*</sup></strong>, Yichi Wang<sup>*</sup>, Jiawei Wen, Jiahui Jiang, Zhaoyu Zhong, Jiangjian Yu, Chunxia Xiao, Haodi Zhang.</span>  
   <span style="font-size: 0.87em; color: #19735b;"><strong>Accepted, IJCAI 2026, CCF-A</strong></span>. Co-first author.
 
