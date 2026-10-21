@@ -10,25 +10,22 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About Me
 
-Since **July 2026**, I have been a **Research Assistant** at [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/) (**HKUST(GZ)**), supervised by **Prof. Kaishun Wu**.
+I am currently a Research Assistant at [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/) (HKUST(GZ)), working with **[Prof. Kaishun Wu](https://kaishun-wu.github.io/)** since July 2026. I received my M.S. (2026) in Computer Technology from [Shenzhen University](https://www.szu.edu.cn/), supervised by **[Prof. Haodi Zhang](https://hdzhangust.github.io/)**, and my B.S. (2023) in Information and Computational Science from [Guangdong University of Technology](https://www.gdut.edu.cn/).
 
-Previously, I studied **Computer Technology** (M.S.) at [Shenzhen University](https://www.szu.edu.cn/) and received my B.S. in **Information and Computational Science** from **Guangdong University of Technology**. My research develops intelligent systems for complex physical and spatial environments through an AI-driven interdisciplinary approach.
-
-My current work centers on **AI for Agri-Climate Systems**, bridging physics-based modeling, data-driven learning, and agent-based reasoning to support reliable decisions in dynamic environmental systems. I am especially interested in physics-informed operator learning, knowledge-enhanced deep reinforcement learning, constrained spatial decision-making, and generalizable knowledge-aware agents for safety-critical scientific applications.
+My research lies at the intersection of **AI for Science and intelligent decision-making**, with applications in agriculture and climate. I combine physical modeling, domain knowledge, and reinforcement learning to study how AI can understand environmental processes and support decisions under practical constraints. My recent work includes neural operators for meteorological downscaling and learning-based optimization for agricultural mitigation and livestock planning.
 
 ### Research Interests
 
-- **Physics-Informed Environment Modeling** — learning multi-scale representations for complex spatial systems, including spherical modeling for meteorological downscaling under strong physical priors.
-- **Knowledge-Integrated Spatial Decision-Making** — integrating domain knowledge, feasibility constraints, and learning-based optimization for spatial planning and strategy optimization.
-- **Knowledge-Aware Scientific Agents** — building interpretable world models and foundation-model-enabled agents with episodic memory, causal reasoning, and safety-aware multi-agent coordination.
-- **AI for Climate Adaptation and Environmental Management** — translating AI methods into trustworthy long-horizon decision support for agri-climate systems.
+- **Physics-Informed Environment Modeling** — Combining physical laws and neural operators to model environmental processes across spatial scales.
+- **Knowledge-Integrated Spatial Decision-Making** — Integrating domain knowledge and reinforcement learning for spatial planning under resource and environmental constraints.
+- **Knowledge-Aware Scientific Agents** — Connecting environmental models, scientific knowledge, and agent reasoning to support long-term planning.
 
-My long-term vision is to advance **generalizable, knowledge-aware agent systems** at the intersection of AI and multidisciplinary science, enabling trustworthy long-horizon decisions in safety-critical domains such as climate adaptation and environmental management.
+My long-term goal is to build **reliable scientific agents that turn an understanding of the physical world into informed action**, helping address challenges in sustainable agriculture and climate adaptation.
 
 <span class='anchor' id='news'></span>
 # 🔥 News
 
-- *2026.7*: I joined HKUST(GZ) as a Research Assistant, supervised by Prof. Kaishun Wu.
+- *2026.7*: I joined HKUST(GZ) as a Research Assistant, supervised by [Prof. Kaishun Wu](https://kaishun-wu.github.io/).
 - *2026.4.28*: MSPNO was accepted by IJCAI 2026. It learns high-resolution meteorological fields with spherical, multi-scale, and physics-informed neural operators.
 
 <span class='anchor' id='education'></span>
@@ -36,6 +33,7 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
 
 - <span style="font-size: 0.92em;">**2023 - 2026** | **M.S. in Computer Technology**</span>  
   **Shenzhen University**, Shenzhen, China  
+  Supervised by **[Prof. Haodi Zhang](https://hdzhangust.github.io/)**.  
   Research on physics-informed operator learning and knowledge-enhanced decision optimization.
 - <span style="font-size: 0.92em;">**2019 - 2023** | **B.S. in Information and Computational Science**</span>  
   **Guangdong University of Technology**, Guangzhou, China  
@@ -71,11 +69,15 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
 <span class='anchor' id='publications'></span>
 # 📝 Selected Publications
 
-\* denotes equal contribution or co-first authorship where indicated by the source CV. Status labels are reported conservatively.
-
-- <span style="font-size: 0.92em;">**[Spherical Physics-informed Neural Operator with Multi-scale Coupling for Meteorological Downscaling](https://www.ijcai.org/proceedings/2026/0734.pdf)**</span><br>
-  <span style="font-size: 0.869em;"><strong>Yiqiang Ye<sup>*</sup></strong>, Yichi Wang<sup>*</sup>, Jiawei Wen, Jiahui Jiang, Zhaoyu Zhong, Jiangjian Yu, Chunxia Xiao, Haodi Zhang.</span>  
-  <span style="font-size: 0.87em; color: #19735b;"><strong>Accepted, IJCAI 2026, CCF-A</strong></span>. Co-first author.
+<article class="publication-card">
+  <div class="publication-meta">
+    <span class="publication-venue">IJCAI</span>
+    <span class="publication-status">Published · 2026</span>
+  </div>
+  <h3 class="publication-title">Spherical Physics-informed Neural Operator with Multi-scale Coupling for Meteorological Downscaling</h3>
+  <p class="publication-authors"><strong>Yiqiang Ye<sup>*</sup></strong>, Yichi Wang<sup>*</sup>, Jiawei Wen, Jiahui Jiang, Zhaoyu Zhong, Jiangjian Yu, Chunxia Xiao, Haodi Zhang.</p>
+  <a class="publication-link" href="https://www.ijcai.org/proceedings/2026/0734.pdf" aria-label="PDF of Spherical Physics-informed Neural Operator with Multi-scale Coupling for Meteorological Downscaling">[PDF]</a>
+</article>
 
 <!--
 - <span style="font-size: 0.92em;">**Keeping China’s agriculture within environmental boundaries through precision mitigation with minimal technology and cost**</span>  
@@ -98,9 +100,14 @@ My long-term vision is to advance **generalizable, knowledge-aware agent systems
   <span style="font-size: 0.87em; color: #c00000;"><strong>Under Review, IJCAI, CCF-A</strong></span>.
 -->
 
-- <span style="font-size: 0.92em;">**Interpretable Pulmonary Disease Diagnosis with Graph Neural Network and Counterfactual Explanations**</span>  
-  <span style="font-size: 0.869em;">Jiahong Li, Yiyuan Chen, Yichi Wang, <strong>Yiqiang Ye</strong>, Min Sun, Hao Ren, Weibin Cheng, Haodi Zhang.</span>  
-  <span style="font-size: 0.87em; color: #19735b;"><strong>Published, SMC-IoT 2023, EI</strong></span>.
+<article class="publication-card">
+  <div class="publication-meta">
+    <span class="publication-venue">SMC-IoT</span>
+    <span class="publication-status">Published · 2023</span>
+  </div>
+  <h3 class="publication-title">Interpretable Pulmonary Disease Diagnosis with Graph Neural Network and Counterfactual Explanations</h3>
+  <p class="publication-authors">Jiahong Li, Yiyuan Chen, Yichi Wang, <strong>Yiqiang Ye</strong>, Min Sun, Hao Ren, Weibin Cheng, Haodi Zhang.</p>
+</article>
 
 <!--
 - <span style="font-size: 0.92em;">**Restructuring China-Brazil agricultural trade to resolve nitrogen pollution and water safety**</span>  

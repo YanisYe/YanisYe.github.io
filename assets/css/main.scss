@@ -87,6 +87,71 @@
 
 }
 
+.page__content .publication-card {
+    margin: 1.25em 0;
+    padding: 1.4em;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+    overflow-wrap: break-word;
+
+    .publication-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.7em;
+        margin-bottom: 0.65em;
+        font-size: 0.8em;
+    }
+
+    .publication-venue {
+        padding: 0.25em 0.75em;
+        border-radius: 999px;
+        background: #df2227;
+        color: #ffffff;
+        font-weight: 700;
+    }
+
+    .publication-status {
+        padding: 0.2em 0.6em;
+        border-radius: 5px;
+        background: #fff0e1;
+        color: #a65308;
+    }
+
+    .publication-title {
+        margin: 0 0 0.45em;
+        color: #222222;
+        font-size: 0.98em;
+        line-height: 1.45;
+    }
+
+    .publication-authors {
+        margin: 0;
+        color: #6b7280;
+        font-size: 0.87em;
+        line-height: 1.65;
+    }
+
+    .publication-link {
+        display: inline-block;
+        margin-top: 0.65em;
+        color: #a65308;
+        font-size: 0.87em;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 1em;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
