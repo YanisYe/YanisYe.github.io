@@ -85,10 +85,14 @@ My long-term goal is to build **reliable scientific agents that turn an understa
   <span style="font-size: 0.87em; color: #c00000;"><strong>Under Review, Nature Communications</strong></span>. Co-first author.
 -->
 
-<!-- - <span style="font-size: 0.92em;">**Deep reinforcement learning unlocks sustainable livestock reallocation to cut nitrogen pollution by 70%**</span>  
-  <span style="font-size: 0.869em;">Xiangwen Fan<sup>*</sup>, Haodi Zhang<sup>*</sup>, Jianghao Wang<sup>*</sup>, Zhaohai Bai<sup>*</sup>, <strong>Yiqiang Ye</strong>, Kaixin Zhu, Wilfried Winiwarter, Xin Zhang, Jiafa Luo, Maryna Strokal, Gang Wang, Bojin Liu, Chenyu Liu, Yanye Zhang, Yanyu Wang, Lu Zhang, Lin Ma.</span>  
-  <span style="font-size: 0.87em; color: #c00000;"><strong>Under Review, Nature Sustainability</strong></span>. First student author.  
-  <a href="https://github.com/ResearchGroupHdZhang/Livestocks-Agent"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ResearchGroupHdZhang/Livestocks-Agent?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a> -->
+<article class="publication-card">
+  <div class="publication-meta">
+    <span class="publication-venue">Nature Food</span>
+    <span class="publication-status">Accepted · 2026</span>
+  </div>
+  <h3 class="publication-title">Spatial optimization of livestock production across five global regions could reduce nitrogen surpluses and environmental pressures</h3>
+  <p class="publication-authors">Xiangwen Fan<sup>*</sup>, Haodi Zhang<sup>*</sup>, Jianghao Wang<sup>*</sup>, Zhaohai Bai<sup>*</sup>, <strong>Yiqiang Ye</strong>, Kaixin Zhu, Wilfried Winiwarter, Xin Zhang, Jiafa Luo, Maryna Strokal, Gang Wang, Bojin Liu, Chenyu Liu, Yanye Zhang, Yanyu Wang, Lu Zhang, Lin Ma.</p>
+</article>
 
 <!--
 - <span style="font-size: 0.92em;">**LF-DET: A Synthetic-to-Real Transfer Learning Framework for Lens Flare Detection**</span>  
